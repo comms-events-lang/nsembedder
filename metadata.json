@@ -1,0 +1,5 @@
+{
+  "name": "Newsletter Embed Generator",
+  "description": "Convert Google Sheets data into beautiful, responsive HTML embeds with Swiper.js galleries and ImageKit optimization.",
+  "requestFramePermissions": []
+}
